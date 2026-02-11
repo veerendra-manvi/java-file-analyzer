@@ -1,0 +1,14 @@
+# Compiled Java files
+*.class
+bin/
+out/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / generated files
+report.txt
